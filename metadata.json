@@ -1,0 +1,8 @@
+{
+  "name": "Remix Turbo 3D Car Racing",
+  "description": "Experience thrilling high-speed 3D car racing with realistic graphics and action-packed tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

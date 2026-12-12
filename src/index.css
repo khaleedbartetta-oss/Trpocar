@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    background-color: #090d16;
+    touch-action: none;
+  }
+}
+
+.font-telemetry {
+  font-family: "Chakra Petch", "Cairo", monospace;
+  font-variant-numeric: tabular-nums;
+}
